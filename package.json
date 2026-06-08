@@ -1,0 +1,20 @@
+{
+  "name": "software-sales-bench",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Benchmarking which AI models understand real business problems and how software can help.",
+  "scripts": {
+    "bench": "tsx src/run.ts",
+    "report": "tsx src/report.ts",
+    "bench:report": "tsx src/run.ts && tsx src/report.ts",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1"
+  }
+}
